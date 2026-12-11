@@ -1,16 +1,8 @@
-Copyright (c) 2026-present SaltyCodes
-All Rights Reserved
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
-This mod (EpicOverKnights) and its source code are the intellectual property of
-SaltyCodes. No part of this mod may be reproduced, distributed, or transmitted
-in any form or by any means, including copying, modifying, merging, publishing,
-or sublicensing, without the prior written permission of the author.
+Copyright (c) [YEAR] [YOUR NAME]
 
-You MAY:
-- Use this mod in any modpack, provided the modpack is free to download.
-- Share the original, unmodified download link.
-
-You MAY NOT:
-- Redistribute modified versions of this mod.
-- Include this mod in a paid modpack or behind a paywall.
-- Decompile, reverse-engineer, or reuse the source code without permission.
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 
+International License. To view a copy of this license, visit 
+http://creativecommons.org/licenses/by-nc/4.0/ or send a letter to 
+Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
